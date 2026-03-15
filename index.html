@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="twitter:title" content="Кто ты в Comedy Woman?">
+    <meta name="twitter:image" property="og:image" content="http://comedy-woman.tnt-online.ru/img/1200x536_vk_all.jpg">
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Кто ты в Comedy Woman?" />
+    <meta property="og:description" content="Узнай, разбираешься ли ты в женском юморе" />
+
+    <meta property="og:image" content="http://comedy-woman.tnt-online.ru/img/1200x630_all.jpg" />
+
+
+    <meta property="og:site_name" content="Кто ты в Comedy Woman?" />
+    <title>Кто ты в Comedy Woman?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4=" crossorigin="anonymous"></script>
+    <script src="main.js?ver=1.1"></script>
+    <script src="device.js"></script>
+    <script type="text/javascript" title="Google Analytics">
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-2865583-8', 'auto');
+        ga('send', 'pageview');
+    </script>
+        <link rel="stylesheet" href="http://cdn.tnt-online.ru/cookie/accept_cookie.css" type="text/css">
+        <script type="text/javascript" src="http://cdn.tnt-online.ru/cookie/accept_cookie.js"></script>
+        <script>
+        // Cookies agreement
+        window.onload = function() {
+            if(!document.getElementsByClassName('gpm-cookie-accepted').length) {
+                var GPM_AcceptCookie = new GPMAcceptCookie('comedy-woman.tnt-online.ru');
+                GPM_AcceptCookie.googleAnalytics(ga);
+                GPM_AcceptCookie.check();
+            }
+        };
+        </script>
+    <script type="text/javascript" title="Yandex.Metrika">
+        (function(d, w, c) {
+            (w[c] = w[c] || []).push(function() {
+                try {
+                    w.yaCounter32937699 = new Ya.Metrika({
+                        id: 32937699,
+                        clickmap: true,
+                        trackLinks: true,
+                        accurateTrackBounce: true
+                    });
+                } catch (e) {}
+            });
+
+            var n = d.getElementsByTagName("script")[0],
+                s = d.createElement("script"),
+                f = function() {
+                    n.parentNode.insertBefore(s, n);
+                };
+            s.type = "text/javascript";
+            s.async = true;
+            s.src = "https://mc.yandex.ru/metrika/watch.js";
+
+            if (w.opera == "[object Opera]") {
+                d.addEventListener("DOMContentLoaded", f, false);
+            } else {
+                f();
+            }
+        })(document, window, "yandex_metrika_callbacks");
+    </script>
+
+    <script type="text/javascript" title="TNS Counter">
+        var img = new Image();
+        img.src = 'http://www.tns-counter.ru/V13a***R>' + document.referrer.replace(/\*/g, '%2a') + '*tnt_ru/ru/CP1251/tmsec=tnt_online/';
+    </script>
+</head>
+
+<body>
+    <!-- Yandex.Metrika noscript -->
+    <noscript><div><img src="https://mc.yandex.ru/watch/32937699" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- TNS noscript -->
+    <noscript><img src="http://www.tns-counter.ru/V13a****tnt_ru/ru/CP1251/tmsec=tnt_online/" width="1" height="1" alt="" /></noscript>
+    <div id="test">
+        <div class="start-test">
+            <a href="http://comedywoman.tnt-online.ru/"><img src="img/logo.jpg" alt="" class="cc-logo"></a>
+            <div class="text-wrap">
+
+                <div class="text">
+                    Разбираешься
+                    <p>в женском юморе?</p>
+
+                </div>
+                <div class="rot text">
+                    Давай проверим!
+                </div>
+                <button id="start" class="start_btn"><img src="img/start-btn.png" alt=""></button>
+            </div>
+
+            <a href="http://tnt-online.ru/"><img src="img/tnt-logo.png" alt="" class="tnt-logo"></a>
+            <img src="img/age.png" alt="" class="age">
+        </div>
+        <div class="main-test">
+            <div class="quest-box">
+                <div class="quest-title">
+
+                    <p></p>
+                    <div class="timer-bg"></div>
+                    <div class="timer"></div>
+
+                </div>
+                <div class="quest-video">
+                    <img class="repeat" src="img/repeat.png">
+                    <div class="quest-video-pereb"></div>
+                    <video src="" id="questVideo" playsinline></video>
+                    <progress id='progress-bar' min='0' max='100' value='0'>
+                        
+                    </progress>
+                    <span class="fake-progress"></span>
+                </div>
+                <div class="quest-ans-video">
+                    <video src="" id="ansVideo" playsinline></video>
+                    <progress id='progress-bar2' min='0' max='100' value='0'></progress>
+                    <span class="fake-progress2"></span>
+                </div>
+                <div class="quest-answer">
+                    <a href="http://comedywoman.tnt-online.ru/"> <img src="img/logo-in.jpg" alt="" class="cc-logo"></a>
+                    <div class="ans-box">
+                        <input type="radio" name="q1" id="q11" value="1">
+                        <label for="q11"></label>
+                        <input type="radio" name="q1" id="q12" value="2">
+                        <label for="q12"></label>
+                        <input type="radio" name="q1" id="q13" value="3">
+                        <label for="q13"></label>
+                        <input type="radio" name="q1" id="q14" value="4">
+                        <label for="q14"></label>
+
+                    </div>
+                    <div class="count-quest"><span></span> / 6</div>
+                    <a href="http://tnt-online.ru/"> <img src="img/tnt-logo.png" alt="" class="tnt-logo"></a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="land">
+        <img src="img/rotate.jpg" alt="">
+    </div>
+</body>
+
+</html>

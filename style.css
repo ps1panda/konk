@@ -1,0 +1,1908 @@
+@font-face {
+    font-family: 'font-awesome';
+    src: ('fonts/FontAwesome.otf');
+}
+
+@font-face {
+    font-family: "TNTSans-Bold";
+    src: url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.eot");
+    src: url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.eot?#iefix")format("embedded-opentype"), url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.woff") format("woff"), url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "TNTSans-Demibold";
+    src: url("http://tnt-design.tnt-online.ru/tnt-sans/demibold/TNTSans-DemiBold.eot");
+    src: url("http://tnt-design.tnt-online.ru/tnt-sans/demibold/TNTSans-DemiBold.eot?#iefix")format("embedded-opentype"), url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.woff") format("woff"), url("http://tnt-design.tnt-online.ru/tnt-sans/bold/TNTSans-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "TNTSans-Light";
+    src: url("fonts/TNTSans-Light.otf");
+    font-style: normal;
+    font-weight: normal;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #571f6a;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#test>div {
+    display: none;
+}
+
+#test .start-test {
+    display: block;
+    height: 100vh;
+    background: url(img/bg.png) no-repeat center 140%/ 95vw;
+    overflow: hidden;
+    width: 100vw;
+}
+
+.start_btn {
+    margin: 2.5vw auto 0px;
+    text-transform: uppercase;
+    display: block;
+    cursor: pointer;
+    padding: 20px;
+    background: none;
+    border: none;
+    transition: all .4s;
+    outline: none;
+    width: 27%;
+}
+
+.start_btn img {
+    width: 100%;
+}
+
+.start_btn:hover {
+    transform: scale(1.05)
+}
+
+label {}
+
+label::before {
+    content: '';
+    width: 2.6vh;
+    height: 2.6vh;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    box-sizing: border-box;
+}
+
+.popup {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    text-align: center;
+    font-size: 30px;
+    display: none;
+}
+
+.wrong {
+    color: #ff1e6d !important;
+}
+
+.right {
+    color: #ffb500 !important;
+}
+
+.rez-box {}
+
+.rezult-test {
+    background: url(img/bg.png) no-repeat center 20% / 100%;
+    height: 100vh;
+    width: 100%;
+}
+
+.quest-title {
+    height: 100vh;
+    width: 74vw;
+    color: #fff;
+    opacity: 0;
+    left: -100vw;
+    background: #571f6a url(img/bg-2.png) no-repeat center / 100% 100%;
+}
+
+.quest-title:after {
+    content: '';
+    background: url(img/shape.png) no-repeat right center;
+    /* color: black; */
+    position: absolute;
+    width: 50px;
+    z-index: 99;
+    right: -50px;
+    top: 50%;
+    height: 174px;
+    margin-top: -87px;
+}
+
+.timer {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    text-align: center;
+    transform: translate(0, -50%);
+    top: 50%;
+    background: #571f6a;
+    color: #fff;
+    border-radius: 50%;
+    right: -30px;
+    font-size: 45px;
+    z-index: 999;
+    font-family: "TNTSans-Demibold";
+}
+
+.timer-bg {
+    position: absolute;
+    content: "";
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(to right, #b95e0f 0%, #e1b101 100%);
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(0, -50%) rotate(0deg);
+    top: 50%;
+    color: #000;
+    border-radius: 50%;
+    right: 0px;
+    font-size: 30px;
+    margin-right: -35px;
+    z-index: 999;
+    animation: rotate 3s infinite linear;
+}
+
+@keyframes rotate {
+    from {
+        transform: translate(0, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(0, -50%) rotate(360deg);
+    }
+}
+
+.quest-title img.age {
+    position: absolute;
+    bottom: 6%;
+    left: 4.2%;
+    width: 44px;
+}
+
+.quest-box {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.quest-title p {
+    position: absolute;
+    width: 70%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    font-size: 70px;
+    text-transform: uppercase;
+    margin: 0px;
+    left: 50%;
+}
+
+.quest-title,
+.quest-video {
+    position: absolute;
+}
+
+.quest-video {
+    height: 100vh;
+    width: 26vw;
+    overflow: hidden;
+    right: -20vw;
+}
+
+.quest-ans-video {
+    position: absolute;
+    width: 70vw;
+    left: 0px;
+    top: 0px;
+    height: 100vh;
+    overflow: hidden;
+    display: none;
+    opacity: 0;
+    z-index: 9;
+}
+
+#progress-bar {
+    position: absolute;
+    bottom: 0px;
+    height: 2%;
+    width: 100%;
+    background: red;
+    -webkit-appearance: none;
+    display: none;
+}
+
+.fake-progress {
+    transition: width .4s;
+    position: absolute;
+    bottom: 0px;
+    height: 2%;
+    background: #571f6a;
+    display: none;
+}
+
+.fake-progress2 {
+    transition: width .4s;
+    position: absolute;
+    bottom: 0px;
+    height: 2%;
+    background: #571f6a;
+    display: none;
+}
+
+.quest-ans-video video {
+    position: absolute;
+    left: 50%;
+    top: 0px;
+    height: 100vh;
+    width: auto;
+    transform: translate(-50%);
+}
+
+.quest-video-pereb {
+    position: absolute;
+    top: 0px;
+    content: '';
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    background: #52185b;
+    opacity: .6;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.quest-video video {
+    position: absolute;
+    left: 50%;
+    top: 0px;
+    height: 100vh;
+    width: auto;
+    transform: translate(-50%);
+}
+
+.quest-answer {
+    position: absolute;
+    right: -26vw;
+    background: #571f6a;
+    width: 26vw;
+    height: 100%;
+    top: 0;
+    display: none;
+    overflow: hidden;
+    transition: all .5s;
+}
+
+.quest-answer>div {
+    position: absolute;
+    top: 50%;
+    left: 14.4%;
+    transform: translate(-0%, -50%);
+    width: 71%;
+}
+
+img.repeat {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    z-index: 9999;
+    display: none;
+    cursor: pointer;
+}
+
+.quest-answer label {
+    display: block;
+    font-size: 2.4vh;
+    margin-bottom: 6%;
+    height: 100%;
+    color: #fff;
+    font-family: "TNTSans-Light";
+    line-height: 2.6vh;
+    font-weight: 100;
+    padding-left: 18%;
+    cursor: pointer;
+    position: relative;
+    letter-spacing: 0px;
+}
+
+.none-active {
+    color: rgb(170, 170, 170) !important;
+}
+
+.none-active:before {
+    border: 3px solid rgb(170, 170, 170);
+}
+
+.count-quest {
+    position: relative !important;
+    top: 82vh !important;
+    text-align: center;
+    color: #8646ab;
+    font-size: 1.6vw;
+    font-family: "TNTSans-Light";
+}
+
+.count-quest span {
+    font-family: "TNTSans-Demibold";
+    font-size: 32px;
+}
+
+.quest-answer img.tnt-logo {
+    width: 46%;
+    margin-left: -23%;
+    bottom: 0px;
+}
+
+img.age {
+    position: absolute;
+    bottom: 6%;
+    left: 3.2%;
+    width: 44px;
+}
+
+img.tnt-logo {
+    width: 12%;
+    position: absolute;
+    left: 50%;
+    margin-left: -6%;
+    bottom: 0.7%;
+}
+
+.start-test .text {
+    font-family: "TNTSans-Bold";
+    text-transform: uppercase;
+    font-size: 3.4vw;
+    color: #fff;
+}
+
+.start-test .text p {
+    transform: rotate(-.01deg);
+    margin-top: -.6%;
+}
+
+.start-test .text.rot {
+    transform: rotate(1.2deg);
+    font-size: 4.9vw;
+    margin-top: -2.3%;
+}
+
+.text-wrap {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 58.5%;
+    width: 100%;
+    text-align: center;
+}
+
+.quest-title p {
+    font-size: 4vw;
+    color: #fff;
+    font-family: "TNTSans-Bold";
+}
+
+.quest-video img.age {
+    position: absolute;
+    bottom: 6%;
+    left: 4.2%;
+    width: 44px;
+    z-index: 9;
+}
+
+.quest-answer .cc-logo {
+    position: absolute;
+    transform: translate(-50%);
+    left: 48%;
+    width: 100%;
+    top: 0%;
+}
+
+.count-quest {
+    font-size: 25px;
+}
+
+[type="radio"]:checked,
+[type="radio"]:not(:checked) {
+    position: absolute;
+    left: -9999px;
+}
+
+[type="radio"]:checked+label:before,
+[type="radio"]:not(:checked)+label:before {}
+
+[type="radio"]:checked+label:before {
+    display: none;
+}
+
+[type="radio"]:checked+label.wrong:after,
+[type="radio"]:not(:checked)+label.wrong:after {
+    content: '';
+    background: url(img/wrong.png) no-repeat center / 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    border-radius: 0%;
+    -webkit-transition: all 0.2s ease;
+    transition: all 0.2s ease;
+    width: 2.6vh;
+    height: 2.6vh;
+}
+
+[type="radio"]:checked+label.right:after,
+[type="radio"]:not(:checked)+label.right:after {
+    content: '';
+    background: url(img/right.png) no-repeat center / 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    border-radius: 0%;
+    -webkit-transition: all 0.2s ease;
+    transition: all 0.2s ease;
+    width: 2.6vh;
+    height: 2.6vh;
+}
+
+[type="radio"]:not(:checked)+label:after {
+    opacity: 0;
+    -webkit-transform: scale(0);
+    transform: scale(0);
+}
+
+[type="radio"]:checked+label:after {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}
+
+img.cc-logo {
+    display: block;
+    margin: 0% auto 0px;
+    width: 55.32%;
+}
+
+.poster {
+    position: absolute;
+    top: -55%;
+    left: 60.2%;
+    width: 67%;
+}
+
+.poster img {
+    width: 100%;
+}
+
+.wrap {
+    position: relative;
+    width: 41%;
+    color: #fff;
+    margin: 14% auto 0;
+    max-width: 800px;
+    pointer-events: none;
+    padding-left: 20%;
+}
+
+.text {
+    font-size: 1.9vw;
+    font-family: "TNTSans-Light";
+    line-height: 126%;
+}
+
+.name {
+    font-size: 3.9vw;
+    font-family: "TNTSans-Bold";
+    text-transform: uppercase;
+    margin-bottom: 3%;
+    line-height: 114%;
+}
+
+.learn {
+    margin-top: 9%;
+    pointer-events: auto;
+}
+
+.learn a {
+    font-size: 1.37vw;
+    font-family: "TNTSans-Light";
+    color: #fff;
+}
+
+.learn a:hover {
+    text-decoration: none;
+}
+
+.soderj img.cc-logo {
+    position: absolute;
+    left: 0px;
+    width: 27.7%;
+    top: 4.6%;
+}
+
+.social {
+    /* display: flex; */
+    position: absolute;
+    bottom: 17%;
+    transform: translate(0, -50%);
+    left: 40.5%;
+    width: 20.2%;
+    /* justify-content: space-between; */
+    /* align-content: start; */
+    text-align: center;
+}
+
+.social img {
+    height: 3vh;
+    width: auto;
+}
+
+.social a {
+    display: inline-block;
+    margin: 0 4%;
+    /* background: red; */
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    line-height: 50px;
+}
+
+.pr1 .poster {
+    width: 40%;
+    top: -11%;
+    left: 40vw;
+}
+
+.pr0 .poster {
+    width: 40%;
+    top: -20%;
+    left: 44vw;
+}
+
+.pr2 .poster {
+    width: 40%;
+    top: -11%;
+    left: 40vw;
+}
+
+.pr3 .poster {
+    top: -11%;
+    width: 40%;
+    left: -4vw;
+}
+
+.pr4 .wrap,
+.pr2 .wrap,
+.pr1 .wrap,
+.pr0 .wrap {
+    position: relative;
+    /* transform: translate(-50%, -50%); */
+    /* top: 40.0%; */
+    /* left: 50%; */
+    width: 41%;
+    color: #fff;
+    text-align: right;
+    margin: 14% auto 0;
+    max-width: 800px;
+    padding-right: 20%;
+    padding-left: 0px;
+}
+
+.pr4 .poster {
+    width: 40%;
+    top: -11%;
+    left: 40vw;
+}
+
+.pr5 .poster {
+    width: 40%;
+    top: -11%;
+    left: -6vw;
+}
+
+.pr6 .poster {
+    top: 23%;
+    width: 40%;
+    left: -4vw;
+}
+
+.fullscreen video {
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    min-width: 100%;
+    min-height: 100%;
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+@media(min-width:1921px) {
+    .quest-answer label {
+        font-size: 1vw;
+    }
+}
+
+@media(min-width:767px) and (max-width:980px) {
+    body {
+        overflow: auto;
+    }
+    div#test {
+        overflow-x: hidden;
+    }
+    .rezult-test {
+        background: url(img/bg-mobile.png) no-repeat center 70%/ 100%;
+        height: auto;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .pr4 .wrap,
+    .pr2 .wrap,
+    .pr1 .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80%;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        padding-top: 43%;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+    .soderj {
+        overflow-x: hidden;
+        width: 100%;
+    }
+    .social {
+        display: flex;
+        position: absolute;
+        transform: translate(0, -50%);
+        left: 24.5%;
+        width: 50.2%;
+        justify-content: space-between;
+        align-content: start;
+        bottom: -40vh;
+    }
+    .text {
+        font-size: 5vw;
+        font-family: "TNTSans-Light";
+        line-height: 126%;
+        order: 2;
+    }
+    .learn a {
+        font-size: 3.37vw;
+        font-family: "TNTSans-Light";
+        color: #fff;
+    }
+    .learn {
+        margin-top: 9%;
+        order: 3;
+    }
+    .poster {
+        order: 1;
+        width: 60% !important;
+        margin: 0 auto !important;
+        position: relative !important;
+        top: 0px !important;
+        left: 0px !important;
+    }
+    .name {
+        font-size: 10.9vw !important;
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        margin-bottom: 3%;
+        line-height: 114%;
+        font-size: 5vw;
+    }
+    .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80% !important;
+        color: #fff;
+        text-align: center !important;
+        display: flex;
+        padding-top: 43%;
+        flex-direction: column;
+        margin: 0 auto;
+        padding-bottom: 40vh;
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+    .quest-box {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: auto;
+    }
+    .quest-answer>div {
+        position: relative;
+        top: 0%;
+        left: 0;
+        transform: translate(0%, 0%);
+        width: 100%;
+        padding: 10%;
+        box-sizing: border-box;
+    }
+    .quest-answer label {
+        display: block;
+        font-size: 3.2vw;
+        margin-bottom: 5%;
+        height: 100%;
+        color: #fff;
+        font-family: "TNTSans-Light";
+        line-height: 145%;
+        font-weight: 100;
+        padding-left: 13%;
+        cursor: pointer;
+        position: relative;
+        letter-spacing: 0px;
+    }
+    .quest-answer {
+        position: absolute;
+        right: 0vw;
+        background: #571f6a;
+        width: 100vw;
+        height: 100%;
+        top: 0;
+        display: none;
+        overflow: auto;
+        transition: all .5s;
+    }
+    #progress-bar2 {
+        display: none;
+    }
+    .quest-answer img.tnt-logo {
+        width: 46%;
+        margin-left: -23%;
+        bottom: -30%;
+        /* position: relative; */
+    }
+    label::before {
+        content: '';
+        width: 5.771vw;
+        height: 5.771vw;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        box-sizing: border-box;
+    }
+    [type="radio"]:checked+label.wrong:after,
+    [type="radio"]:not(:checked)+label.wrong:after {
+        content: '';
+        background: url(img/wrong.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    [type="radio"]:checked+label.right:after,
+    [type="radio"]:not(:checked)+label.right:after {
+        content: '';
+        background: url(img/right.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    .quest-ans-video {
+        pointer-events: none;
+        position: absolute;
+        width: 100vw;
+        left: 0px;
+        top: 0px;
+        height: auto;
+        overflow: hidden;
+        display: none;
+        opacity: 0;
+        z-index: 9;
+        height: 100%;
+    }
+    .quest-ans-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        z-index: 999;
+        transform: translate(-50%, -50%);
+    }
+    .quest-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        transform: translate(-50%, -50%);
+    }
+    .quest-title {
+        height: 74vh;
+        width: 100%;
+        color: #fff;
+        opacity: 1;
+        left: 0px;
+        transition: all .5s;
+        top: -100%;
+    }
+    .quest-answer .cc-logo {
+        position: relative;
+        transform: translate(-0%);
+        left: 0;
+        width: 77%;
+        top: 0%;
+        margin: 0 auto 24vh;
+    }
+    .count-quest {
+        top: 0px !important;
+        padding: 0px !important;
+    }
+    img.cc-logo {
+        display: block;
+        margin: 0 auto;
+        width: 100%;
+        position: absolute;
+        transform: translate(-50%, 0);
+        left: 50%;
+        top: 4%;
+    }
+    .start-test .text {
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        font-size: 6.4vw;
+        color: #fff;
+    }
+    .start-test .text.rot {
+        transform: rotate(1.2deg);
+        font-size: 8.9vw;
+        margin-top: -5.3%;
+    }
+    .start_btn {
+        margin: 2.5vw auto 0px;
+        text-transform: uppercase;
+        display: block;
+        cursor: pointer;
+        padding: 20px;
+        background: none;
+        border: none;
+        transition: all .4s;
+        outline: none;
+        width: 57%;
+    }
+    img.age {
+        position: absolute;
+        bottom: 3%;
+        left: 3.2%;
+        width: 24px;
+    }
+    img.tnt-logo {
+        width: 22%;
+        position: absolute;
+        left: 50%;
+        margin-left: -11%;
+        bottom: 0.7%;
+    }
+    .quest-box {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: auto;
+    }
+    .quest-title p {
+        font-size: 9vw;
+        color: #fff;
+        width: 90%;
+        font-family: "TNTSans-Bold";
+    }
+    .timer {
+        position: absolute;
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        text-align: center;
+        transform: translate(0, -50%);
+        top: 100%;
+        background: #571f6a;
+        color: #fff;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 45px;
+        z-index: 999;
+        font-family: "TNTSans-Demibold";
+        margin-right: -35px;
+    }
+    .timer-bg {
+        position: absolute;
+        content: "";
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(to right, #b95e0f 0%, #e1b101 100%);
+        border-radius: 50%;
+        position: absolute;
+        transform: translate(0, -50%) rotate(0deg);
+        top: 100%;
+        color: #000;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 30px;
+        margin-right: -39.5px;
+        z-index: 999;
+        animation: rotate 3s infinite linear;
+    }
+    .quest-video {
+        height: 26vh;
+        width: 100vw;
+        overflow: hidden;
+        right: 0px;
+        bottom: -100%;
+        z-index: 99;
+    }
+    .soderj img.cc-logo {
+        position: absolute;
+        left: 60%;
+        width: 100%;
+        top: 4.6%;
+    }
+    .social {
+        display: flex;
+        position: absolute;
+        bottom: -38.7vw;
+        transform: translate(0, -50%);
+        left: 24.5%;
+        width: 50.2%;
+        justify-content: space-between;
+        align-content: start;
+    }
+    .name {
+        font-size: 10.9vw;
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        margin-bottom: 3%;
+        line-height: 114%;
+    }
+    .text {
+        font-size: 4vw;
+        font-family: "TNTSans-Light";
+        line-height: 126%;
+    }
+    img.tnt-logo {
+        width: 40%;
+        position: absolute;
+        left: 50%;
+        margin-left: -20%;
+        bottom: -0.6%;
+    }
+    .quest-answer img.tnt-logo {
+        width: 40%;
+        margin-left: -20%;
+        bottom: 0%;
+        position: relative !important;
+        margin-top: 40px;
+    }
+    #test .start-test {
+        display: block;
+        height: 100vh;
+        background: url(img/bg.png) no-repeat center bottom / 100%;
+        overflow: hidden;
+    }
+    .link1 {
+        top: 4.6%;
+        left: 0%;
+        width: 100%;
+        position: absolute;
+        display: block;
+        overflow: hidden;
+    }
+    .soderj img.cc-logo {
+        position: relative;
+        left: 0%;
+        width: 100%;
+        top: 0%;
+        transform: translate(0);
+        margin-left: 12%;
+    }
+    .link2 {
+        width: 40%;
+        position: absolute;
+        left: 50%;
+        margin-left: -20%;
+        bottom: -54.6vh;
+    }
+    .rezult-test img.tnt-logo {
+        width: 100%;
+        position: relative;
+        left: 0%;
+        margin-left: 0%;
+        bottom: 0px;
+    }
+}
+
+@media(max-width:767px) {
+    .link1 {
+        top: 4.6%;
+        left: 0%;
+        width: 100%;
+        position: absolute;
+        display: block;
+        overflow: hidden;
+    }
+    .count-quest {
+        position: absolute;
+        top: 0vh !important;
+        padding: 0px !important;
+    }
+    img.age {
+        position: absolute;
+        bottom: 4.2%;
+        left: 8.3%;
+        width: 22px;
+    }
+    .rezult-test img.tnt-logo {
+        width: 40%;
+        position: absolute;
+        left: 50%;
+        margin-left: -20%;
+        bottom: -59.6vh;
+    }
+    img.tnt-logo {
+        width: 40%;
+        position: absolute;
+        left: 50%;
+        margin-left: -20%;
+        bottom: -.6%;
+    }
+    .quest-answer .cc-logo {
+        position: relative;
+        transform: translate(-0%);
+        left: 0;
+        width: 77%;
+        top: 0%;
+        margin: 0 auto 24vh;
+    }
+    img.cc-logo {
+        display: block;
+        margin: 0 auto;
+        width: 100%;
+        position: absolute;
+        transform: translate(-50%, 0);
+        left: 50%;
+        top: 1%;
+    }
+    .start-test .text {
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        font-size: 6.4vw;
+        color: #fff;
+    }
+    .start-test .text p {
+        transform: rotate(-.01deg);
+        margin-top: 0%;
+    }
+    .start-test .text.rot {
+        transform: rotate(1.2deg);
+        font-size: 11.4vw;
+        margin-top: -5.3%;
+        line-height: 104%;
+    }
+    .start_btn {
+        margin: 0 auto 0px;
+        text-transform: uppercase;
+        display: block;
+        cursor: pointer;
+        padding: 20px;
+        background: none;
+        border: none;
+        transition: all .4s;
+        outline: none;
+        width: 94%;
+    }
+    div#test {
+        overflow-x: hidden;
+    }
+    .quest-title {
+        height: 74vh;
+        width: 100%;
+        color: #fff;
+        opacity: 1;
+        left: 0px;
+        transition: all .5s;
+        top: -100%;
+        background: #571f6a url(img/bg-2.png) no-repeat -90px center / 180%;
+    }
+    .quest-video {
+        height: 26vh;
+        width: 100vw;
+        overflow: hidden;
+        right: 0px;
+        bottom: -100%;
+        z-index: 99;
+    }
+    .quest-title:after {
+        content: '';
+        background: url(img/shape.png) no-repeat right center;
+        /* color: black; */
+        position: absolute;
+        width: 50px;
+        z-index: 999;
+        left: 50%;
+        top: 100%;
+        height: 174px;
+        transform: rotate(90deg);
+        margin-left: -25px;
+        margin-top: -62px;
+    }
+    .timer {
+        position: absolute;
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        text-align: center;
+        transform: translate(0, -50%);
+        top: 100%;
+        background: #571f6a;
+        color: #fff;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 45px;
+        z-index: 9999;
+        font-family: "TNTSans-Demibold";
+        margin-right: -35px;
+    }
+    #test .start-test {
+        display: block;
+        height: 100vh;
+        background: url(img/bg-mobile.png) no-repeat 0px 140px / 100%;
+        overflow: hidden;
+    }
+    .timer-bg {
+        position: absolute;
+        content: "";
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(to right, #b95e0f 0%, #e1b101 100%);
+        border-radius: 50%;
+        position: absolute;
+        transform: translate(0, -50%) rotate(0deg);
+        top: 100%;
+        color: #000;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 30px;
+        margin-right: -40px;
+        z-index: 9999;
+        animation: rotate 3s infinite linear;
+    }
+    .quest-title p {
+        font-size: 10vw;
+        color: #fff;
+        width: 90%;
+        font-family: "TNTSans-Bold";
+    }
+    .quest-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        transform: translate(-50%, -50%);
+    }
+    .quest-answer>div {
+        position: absolute;
+        top: 65%;
+        left: 0;
+        transform: translate(-0%, -50%);
+        width: 100%;
+        padding: 10%;
+        box-sizing: border-box;
+    }
+    .quest-box {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: auto;
+    }
+    .quest-answer>div {
+        position: relative;
+        top: 0%;
+        left: 0;
+        transform: translate(0%, 0%);
+        width: 100%;
+        padding: 10%;
+        box-sizing: border-box;
+    }
+    .fake-progress {
+        display: none;
+    }
+    #progress-bar {
+        display: none;
+    }
+    .fake-progress2 {
+        display: none;
+    }
+    #progress-bar2 {
+        display: none;
+    }
+    .quest-answer label {
+        display: block;
+        font-size: 4.2vw;
+        margin-bottom: 6%;
+        height: 100%;
+        color: #fff;
+        font-family: "TNTSans-Light";
+        line-height: 145%;
+        font-weight: 100;
+        padding-left: 18%;
+        cursor: pointer;
+        position: relative;
+        letter-spacing: 0px;
+    }
+    .quest-answer {
+        position: absolute;
+        right: 0vw;
+        background: #571f6a;
+        width: 100vw;
+        height: 100%;
+        top: 0;
+        display: none;
+        overflow: auto;
+        transition: all .5s;
+    }
+    .quest-answer img.tnt-logo {
+        width: 46%;
+        margin-left: -23%;
+        /* bottom: -50%; */
+        position: relative;
+        margin-top: 10%;
+    }
+    label::before {
+        content: '';
+        width: 5.771vw;
+        height: 5.771vw;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        box-sizing: border-box;
+    }
+    [type="radio"]:checked+label.wrong:after,
+    [type="radio"]:not(:checked)+label.wrong:after {
+        content: '';
+        background: url(img/wrong.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    [type="radio"]:checked+label.right:after,
+    [type="radio"]:not(:checked)+label.right:after {
+        content: '';
+        background: url(img/right.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    .quest-ans-video {
+        pointer-events: none;
+        position: absolute;
+        width: 100vw;
+        left: 0px;
+        top: 0px;
+        height: auto;
+        overflow: hidden;
+        display: none;
+        opacity: 0;
+        z-index: 9;
+        height: 100%;
+    }
+    .quest-ans-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        z-index: 999;
+        transform: translate(-50%, -50%);
+    }
+    .social {
+        display: flex;
+        position: absolute;
+        transform: translate(0, -50%);
+        left: 24.5%;
+        width: 50.2%;
+        justify-content: space-between;
+        align-content: start;
+        bottom: -45vh;
+    }
+    .rezult-test {
+        background: url(img/bg-mobile.png) no-repeat center 31vh/ 100%;
+        height: auto;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .soderj {
+        overflow-x: hidden;
+        width: 100%;
+    }
+    .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80% !important;
+        color: #fff;
+        text-align: center !important;
+        display: flex;
+        padding-top: 43%;
+        flex-direction: column;
+        margin: 0 auto;
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+        padding-bottom: 43%;
+        pointer-events: none;
+    }
+    .pr4 .wrap,
+    .pr2 .wrap,
+    .pr1 .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80%;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        padding-top: 43%;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+    body {
+        overflow: auto
+    }
+    .learn a {
+        font-size: 4.37vw;
+        font-family: "TNTSans-Light";
+        color: #fff;
+    }
+    .poster {
+        order: 1;
+        width: 80% !important;
+        margin: 0 auto !important;
+        position: relative !important;
+        top: 0px !important;
+        left: 0px !important;
+    }
+    .name {
+        font-size: 10.9vw !important;
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        margin-bottom: 3%;
+        line-height: 114%;
+        font-size: 5vw;
+    }
+    .text {
+        font-size: 5vw;
+        font-family: "TNTSans-Light";
+        line-height: 126%;
+        order: 2;
+    }
+    .learn {
+        margin-top: 9%;
+        order: 3;
+        pointer-events: auto;
+    }
+    .soderj img.cc-logo {
+        position: relative;
+        left: 0%;
+        width: 100%;
+        top: 0%;
+        transform: translate(0);
+        margin-left: 12%;
+    }
+    .link2 {
+        width: 40%;
+        position: absolute;
+        left: 50%;
+        margin-left: -20%;
+        bottom: -59.6vh;
+    }
+    .rezult-test img.tnt-logo {
+        width: 100%;
+        position: relative;
+        left: 0%;
+        margin-left: 0%;
+        bottom: 0px;
+    }
+    .text-wrap {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        left: 50%;
+        top: 60.5%;
+        width: 100%;
+        text-align: center;
+        overflow: hidden;
+    }
+}
+
+@media only screen and (max-device-width: 1024px) and (orientation:landscape) {
+    body {
+        overflow: auto;
+    }
+    div#test {
+        overflow-x: hidden;
+    }
+    .rezult-test {
+        background: url(img/bg-mobile.png) no-repeat center 32vh/ 100%;
+        height: auto;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .pr4 .wrap,
+    .pr2 .wrap,
+    .pr1 .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80%;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        padding-top: 23%;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+    .soderj {
+        overflow-x: hidden;
+        width: 100%;
+    }
+    .social {
+        display: flex;
+        position: absolute;
+        transform: translate(0, -50%);
+        left: 24.5%;
+        width: 50.2%;
+        justify-content: space-between;
+        align-content: start;
+        bottom: -40vh;
+    }
+    .text {
+        font-size: 5vw;
+        font-family: "TNTSans-Light";
+        line-height: 126%;
+        order: 2;
+    }
+    .learn a {
+        font-size: 3.37vw;
+        font-family: "TNTSans-Light";
+        color: #fff;
+    }
+    .learn {
+        margin-top: 9%;
+        order: 3;
+    }
+    .poster {
+        order: 1;
+        width: 50% !important;
+        margin: 0 auto !important;
+        position: relative !important;
+        top: 0px !important;
+        left: 0px !important;
+    }
+    .name {
+        font-size: 10.9vw !important;
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        margin-bottom: 3%;
+        line-height: 114%;
+        font-size: 5vw;
+    }
+    .wrap {
+        position: relative;
+        transform: translate(-0%, -0%);
+        top: 0;
+        left: 0;
+        width: 80% !important;
+        color: #fff;
+        text-align: center !important;
+        display: flex;
+        padding-top: 23%;
+        flex-direction: column;
+        margin: 0 auto;
+        padding-bottom: 40vh;
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+    .quest-box {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: auto;
+    }
+    .quest-answer>div {
+        position: relative;
+        top: 0%;
+        left: 0;
+        transform: translate(0%, 0%);
+        width: 100%;
+        padding: 10%;
+        box-sizing: border-box;
+    }
+    .quest-answer label {
+        display: block;
+        font-size: 3.2vw;
+        margin-bottom: 5%;
+        height: 100%;
+        color: #fff;
+        font-family: "TNTSans-Light";
+        line-height: 145%;
+        font-weight: 100;
+        padding-left: 13%;
+        cursor: pointer;
+        position: relative;
+        letter-spacing: 0px;
+    }
+    .quest-answer {
+        position: absolute;
+        right: 0vw;
+        background: #571f6a;
+        width: 100vw;
+        height: 100%;
+        top: 0;
+        display: none;
+        overflow: auto;
+        transition: all .5s;
+    }
+    .count-quest {
+        top: 0px !important;
+        padding: 0px !important;
+    }
+    #progress-bar2 {
+        display: none;
+    }
+    .quest-answer img.tnt-logo {
+        width: 46%;
+        margin-left: -23%;
+        bottom: -30%;
+        /* position: relative; */
+    }
+    label::before {
+        content: '';
+        width: 5.771vw;
+        height: 5.771vw;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        box-sizing: border-box;
+    }
+    [type="radio"]:checked+label.wrong:after,
+    [type="radio"]:not(:checked)+label.wrong:after {
+        content: '';
+        background: url(img/wrong.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    [type="radio"]:checked+label.right:after,
+    [type="radio"]:not(:checked)+label.right:after {
+        content: '';
+        background: url(img/right.png) no-repeat center / 100%;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        border-radius: 0%;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+        width: 5.771vw;
+        height: 5.771vw;
+    }
+    .quest-ans-video {
+        pointer-events: none;
+        position: absolute;
+        width: 100vw;
+        left: 0px;
+        top: 0px;
+        height: auto;
+        overflow: hidden;
+        display: none;
+        opacity: 0;
+        z-index: 9;
+        height: 100%;
+    }
+    .quest-ans-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        z-index: 999;
+        transform: translate(-50%, -50%);
+    }
+    .quest-video video {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        height: auto;
+        width: 100vw;
+        transform: translate(-50%, -50%);
+    }
+    .quest-title {
+        height: 74vh;
+        width: 100%;
+        color: #fff;
+        opacity: 1;
+        left: 0px;
+        transition: all .5s;
+        top: -100%;
+    }
+    .quest-answer .cc-logo {
+        position: relative;
+        transform: translate(-0%);
+        left: 0;
+        width: 60%;
+        top: 0%;
+        margin: 0 auto 24vh;
+    }
+    img.cc-logo {
+        display: block;
+        margin: 0 auto;
+        width: 70%;
+        position: absolute;
+        transform: translate(-50%, 0);
+        left: 50%;
+        top: -2%;
+    }
+    .start-test .text {
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        font-size: 5.4vw;
+        color: #fff;
+    }
+    .start-test .text.rot {
+        transform: rotate(1.2deg);
+        font-size: 7.9vw;
+        margin-top: -5.3%;
+    }
+    .start_btn {
+        margin: 2.5vw auto 0px;
+        text-transform: uppercase;
+        display: block;
+        cursor: pointer;
+        padding: 20px;
+        background: none;
+        border: none;
+        transition: all .4s;
+        outline: none;
+        width: 37%;
+    }
+    img.age {
+        position: absolute;
+        bottom: 3%;
+        left: 3.2%;
+        width: 24px;
+    }
+    img.tnt-logo {
+        width: 22%;
+        position: absolute;
+        left: 50%;
+        margin-left: -11%;
+        bottom: 0.7%;
+    }
+    .quest-box {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: auto;
+    }
+    .quest-title p {
+        font-size: 9vw;
+        color: #fff;
+        width: 90%;
+        font-family: "TNTSans-Bold";
+    }
+    .timer {
+        position: absolute;
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        text-align: center;
+        transform: translate(0, -50%);
+        top: 100%;
+        background: #571f6a;
+        color: #fff;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 45px;
+        z-index: 999;
+        font-family: "TNTSans-Demibold";
+        margin-right: -35px;
+    }
+    .timer-bg {
+        position: absolute;
+        content: "";
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(to right, #b95e0f 0%, #e1b101 100%);
+        border-radius: 50%;
+        position: absolute;
+        transform: translate(0, -50%) rotate(0deg);
+        top: 100%;
+        color: #000;
+        border-radius: 50%;
+        right: 50%;
+        font-size: 30px;
+        margin-right: -39.5px;
+        z-index: 999;
+        animation: rotate 3s infinite linear;
+    }
+    .quest-video {
+        height: 26vh;
+        width: 100vw;
+        overflow: hidden;
+        right: 0px;
+        bottom: -100%;
+        z-index: 99;
+    }
+    .social {
+        display: flex;
+        position: absolute;
+        bottom: -59.7vw;
+        transform: translate(0, -50%);
+        left: 30.5%;
+        width: 40.2%;
+        justify-content: space-between;
+        align-content: start;
+    }
+    .name {
+        font-size: 10.9vw;
+        font-family: "TNTSans-Bold";
+        text-transform: uppercase;
+        margin-bottom: 3%;
+        line-height: 114%;
+    }
+    .text {
+        font-size: 4vw;
+        font-family: "TNTSans-Light";
+        line-height: 126%;
+    }
+    img.tnt-logo {
+        width: 16%;
+        position: absolute;
+        left: 50%;
+        margin-left: -8%;
+        bottom: -0.6%;
+    }
+    .quest-answer img.tnt-logo {
+        width: 40%;
+        margin-left: -20%;
+        bottom: 0%;
+        position: relative !important;
+        margin-top: 40px;
+    }
+    #test .start-test {
+        display: block;
+        height: 100vh;
+        background: url(img/bg.png) no-repeat center bottom / 100%;
+        overflow: hidden;
+    }
+    .link1 {
+        top: 4.6%;
+        left: 0%;
+        width: 100%;
+        position: absolute;
+        display: block;
+        overflow: hidden;
+    }
+    .soderj img.cc-logo {
+        position: relative;
+        left: 0%;
+        width: 50%;
+        top: 0%;
+        transform: translate(0);
+        margin-left: 29%;
+    }
+    .link2 {
+        width: 20%;
+        position: absolute;
+        left: 50%;
+        margin-left: -10%;
+        bottom: -100.6vh;
+    }
+    .rezult-test img.tnt-logo {
+        width: 100%;
+        position: relative;
+        left: 0%;
+        margin-left: 0%;
+        bottom: 0px;
+    }
+}
+
+.mobile.landscape #test {
+    display: none;
+}
+
+.mobile.landscape .land {
+    display: block;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.mobile.portrait #test {}
+
+.land {
+    display: none;
+}
+
+.land img {
+    height: 100vh;
+    /* margin: 0 auto; */
+    position: absolute;
+    width: auto;
+    transition: transform(-50%);
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 50%;
+}

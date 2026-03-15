@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Кто ты в Comedy Woman?" />
+    <meta property="og:description" content="Узнай, разбираешься ли ты в женском юморе" />
+    <meta property="og:image" content="http://comedy-woman.tnt-online.ru/img/1200x630_1.jpg" />
+    <meta property="og:url" content="http://comedy-woman.tnt-online.ru/rez1.html" />
+    <meta property="og:site_name" content="Кто ты в Comedy Woman?" />
+    <title>Кто ты в Comedy Woman?</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4=" crossorigin="anonymous"></script>
+    <script src="main.js?ver=1.1"></script>
+    <script>
+        $(function() {
+            $('.vk').click(function() {
+                Share.vkontakte('http://comedy-woman.tnt-online.ru/', 'Кто ты в Comedy Woman?', 'http://comedy-woman.tnt-online.ru/img/1200x536_' + 1 + '.jpg', 'Узнай, разбираешься ли ты в женском юморе')
+            })
+            $('.fb').click(function() {
+                Share.facebook('http://comedy-woman.tnt-online.ru/rez1.html#fromfb', 'Кто ты в Comedy Woman?', 'http://comedy-woman.tnt-online.ru/img/1200x630_' + 1 + '.jpg', 'Узнай, разбираешься ли ты в женском юморе')
+            })
+            $('.ok').click(function() {
+                Share.odnoklassniki('http://comedy-woman.tnt-online.ru/', 'Узнай, разбираешься ли ты в женском юморе')
+            })
+        })
+    </script>
+    <style>
+        @media (max-width: 767px) {
+            .link2 {
+                width: 40%;
+                position: absolute;
+                left: 50%;
+                margin-left: -20%;
+                bottom: -59.6vh;
+            }
+            .social {
+                display: flex;
+                position: absolute;
+                transform: translate(0, -50%);
+                left: 31.5%;
+                width: 40.2%;
+                justify-content: space-between;
+                align-content: start;
+                bottom: -45vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="rezult-test">
+        <div class="soderj">
+            <a href="http://comedywoman.tnt-online.ru/" class="link1"> <img src="img/logo-last.jpg" alt="" class="cc-logo"></a>
+            <a href="http://tnt-online.ru/" class="link2"><img src="img/tnt-logo.png" alt="" class="tnt-logo"></a>
+            <div class="social">
+                <a class="vk" href="#" onclick=""><img src="img/vk.png" alt=""></a>
+                <a class="fb" href="#" onclick=""><img src="img/fb.png" alt=""></a>
+
+            </div>
+        </div>
+
+
+        <div class="rez-box pr1">
+            <div class="wrap">
+                <div class="name">Наденька </div>
+                <div class="text">В юморе ты – куколка! Красотка и спортсменка (так ведь?). Поймешь любую шутку! Или не поймешь. Но все равно посмеешься. Как наша Наденька
+                </div>
+                <div class="learn">
+                    <a href="http://comedywoman.tnt-online.ru/">
+                                Узнай больше о новом сезоне
+                            </a></div>
+                <div class="poster">
+                    <img src="img/nadya.png" alt="">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
